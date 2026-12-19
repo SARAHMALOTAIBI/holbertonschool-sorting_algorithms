@@ -32,5 +32,8 @@ void counting_sort(int *array, size_t size);
 void merge_parts(int *array, int *tmp, size_t left, size_t size);
 void merge_split(int *array, int *tmp, size_t size);
 void merge_sort(int *array, size_t size);
+void swap_ints(int *array, size_t size, size_t a, size_t b);
+void sift_down(int *array, size_t size, size_t root, size_t end);
+void heap_sort(int *array, size_t size);
 
 #endif /* SORT_H */
