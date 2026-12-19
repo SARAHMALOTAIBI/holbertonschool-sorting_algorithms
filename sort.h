@@ -29,5 +29,8 @@ void shell_sort(int *array, size_t size);
 void cocktail_sort_list(listint_t **list);
 int get_max(int *array, size_t size);
 void counting_sort(int *array, size_t size);
+void merge_parts(int *array, int *tmp, size_t left, size_t size);
+void merge_split(int *array, int *tmp, size_t size);
+void merge_sort(int *array, size_t size);
 
 #endif /* SORT_H */
