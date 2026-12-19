@@ -4,3 +4,4 @@
 3. Quick sort
 4. Shell sort - Knuth sequence
 5. Cocktail shaker sort
+6. Counting sort
