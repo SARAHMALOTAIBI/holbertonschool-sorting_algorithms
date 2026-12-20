@@ -35,5 +35,7 @@ void merge_sort(int *array, size_t size);
 void swap_ints(int *array, size_t size, size_t a, size_t b);
 void sift_down(int *array, size_t size, size_t root, size_t end);
 void heap_sort(int *array, size_t size);
+void sort_by_digit(int *array, size_t size, long exp, int *out);
+void radix_sort(int *array, size_t size);
 
 #endif /* SORT_H */
