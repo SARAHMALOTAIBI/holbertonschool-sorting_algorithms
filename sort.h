@@ -40,5 +40,8 @@ void radix_sort(int *array, size_t size);
 void bitonic_merge(int *array, size_t start, size_t seq, int up);
 void bitonic_split(int *array, size_t size, size_t start, size_t seq, int up);
 void bitonic_sort(int *array, size_t size);
+int hoare_partition(int *array, size_t size, int low, int high);
+void hoare_sort(int *array, size_t size, int low, int high);
+void quick_sort_hoare(int *array, size_t size);
 
 #endif /* SORT_H */
