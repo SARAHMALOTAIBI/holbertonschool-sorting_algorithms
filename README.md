@@ -10,3 +10,4 @@
 9. Radix sort
 10. Bitonic sort
 11. Quick sort - Hoare partition scheme
+12. Dealer - sorts a deck of cards
