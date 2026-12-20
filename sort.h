@@ -37,5 +37,8 @@ void sift_down(int *array, size_t size, size_t root, size_t end);
 void heap_sort(int *array, size_t size);
 void sort_by_digit(int *array, size_t size, long exp, int *out);
 void radix_sort(int *array, size_t size);
+void bitonic_merge(int *array, size_t start, size_t seq, int up);
+void bitonic_split(int *array, size_t size, size_t start, size_t seq, int up);
+void bitonic_sort(int *array, size_t size);
 
 #endif /* SORT_H */
